@@ -12,12 +12,14 @@ Place N queens on an NxN grid divided into N colored regions such that:
 
 ## Commands
 
-- `npm run dev` — Start development server
-- `npm run build` — Type-check and build for production
-- `npm run preview` — Preview production build locally
-- `npm test` — Run tests (vitest)
-- `npm run test:watch` — Run tests in watch mode
-- `npm run lint` — Run Biome (`biome check`)
+- `bun run dev` — Start development server
+- `bun run build` — Type-check and build for production
+- `bun run preview` — Preview production build locally
+- `bun run test` — Run tests (vitest)
+- `bun run test:watch` — Run tests in watch mode
+- `bun run lint` — Run Biome (`biome check`)
+
+Use Bun as the package manager (`bun install`, `bun add`); `bun.lock` is the only lockfile. Use `bun run test`, not `bun test` — the latter runs Bun's own test runner instead of vitest.
 
 ## Architecture
 
