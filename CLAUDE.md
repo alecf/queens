@@ -17,7 +17,7 @@ Place N queens on an NxN grid divided into N colored regions such that:
 - `npm run preview` — Preview production build locally
 - `npm test` — Run tests (vitest)
 - `npm run test:watch` — Run tests in watch mode
-- `npm run lint` — Run ESLint
+- `npm run lint` — Run Biome (`biome check`)
 
 ## Architecture
 
