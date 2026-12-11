@@ -17,16 +17,16 @@ A web-based version of the Queens puzzle game. Place N queens on an NxN grid div
 ## Getting Started
 
 ```bash
-npm install
-npm run dev
+bun install
+bun run dev
 ```
 
 ## Development
 
 ```bash
-npm test          # Run tests
-npm run build     # Production build
-npm run preview   # Preview build locally
+bun run test      # Run tests
+bun run build     # Production build
+bun run preview   # Preview build locally
 ```
 
 ## Deployment
@@ -34,7 +34,7 @@ npm run preview   # Preview build locally
 Build output goes to `dist/`. Deploy to Cloudflare Pages or any static hosting.
 
 ```bash
-npm run build
+bun run build
 ```
 
 ## Tech Stack

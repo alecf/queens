@@ -1,6 +1,6 @@
 /**
  * Sample board generation metrics to understand difficulty distribution per board size.
- * Run with: npx tsx scripts/sample-difficulty.ts
+ * Run with: bun scripts/sample-difficulty.ts
  */
 import { generateBoard } from '../src/lib/generator';
 import type { BoardSize } from '../src/lib/types';
